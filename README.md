@@ -4,6 +4,8 @@ I built two versions of a 4-bit processor in Logisim to see how the same instruc
 
 This repository documents the designs and a simulation trace. The editable Logisim circuits are not included in this snapshot.
 
+[Instruction set](docs/Instruction_Set.md) · [42-cycle verification trace](docs/Verification.md)
+
 ## What changes between designs?
 
 | Feature | Single-cycle | Multicycle |
@@ -15,7 +17,13 @@ This repository documents the designs and a simulation trace. The editable Logis
 
 Cycle counts alone cannot establish which design runs faster. That comparison also requires the clock period of each implementation.
 
-## Multicycle execution
+## Single-cycle circuit
+
+![Single-cycle CPU schematic in Logisim](images/Single_Cycle_CPU.png)
+
+## Multicycle circuit
+
+![Multicycle CPU schematic in Logisim](images/Multicycle_CPU.png)
 
 During fetch, the instruction register captures the ROM output and the 4-bit program counter advances. The decoder reads the stored instruction. During execute, the controller enables the selected register writes or redirects the program counter for a taken branch.
 
